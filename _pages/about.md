@@ -27,7 +27,7 @@ latest_posts:
   enabled: false
 ---
 
-I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating May 2027). I build **real-time sensing and control systems on real hardware for noisy, non-linear systems**, combining control theory, physical sensors, and machine learning. My thesis unites all three to monitor and control metal 3D printing as it happens; in parallel, I work with **Los Alamos National Laboratory** on perception for robots that inspect structures for hidden damage. I’m drawn to safety-critical autonomy: self-driving vehicles, inspection robotics, and manufacturing automation.
+I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating May 2028). I build **real-time sensing and control systems on real hardware for noisy, non-linear systems**, combining control theory, physical sensors, and machine learning. My thesis unites all three to monitor and control metal 3D printing as it happens; in parallel, I work with **Los Alamos National Laboratory** on perception for robots that inspect structures for hidden damage. Most recently, as a **Physical Science Research Intern at Meta Reality Labs**, I built a real-time, end-to-end on-device AI audio system for AR glasses, from model training to firmware. I’m drawn to safety-critical autonomy: self-driving vehicles, inspection robotics, and manufacturing automation.
 
 ---
 

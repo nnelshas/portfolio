@@ -6,7 +6,7 @@ cv:
   location: Atlanta, GA
   image: assets/img/meLinked.jpg
   summary: >
-    NSF-GRFP Fellow (2024) and Robotics PhD candidate at Georgia Tech (graduating May 2027). I build
+    NSF-GRFP Fellow (2024) and Robotics PhD candidate at Georgia Tech (graduating May 2028). I build
     sensing and control systems for fast, unpredictable hardware, combining multi-sensor fusion,
     self-tuning adaptive control (Lyapunov-based MRAC), and machine learning. My work spans the full
     autonomy stack — from sensor design and provably-stable control to vision-language robot models —
@@ -26,7 +26,7 @@ cv:
         area: Robotics / Mechanical Engineering
         studyType: "PhD (Candidate) · M.S.M.E. (Completed) · B.S.M.E. (Completed)"
         start_date: 2020
-        end_date: "2027 (expected)"
+        end_date: "2028 (expected)"
         score: "GPA: 4.0 / 4.0"
         highlights:
           - "**NSF-GRFP Fellow (2024)** — one of ~2,000 awarded nationally per year"
@@ -48,6 +48,18 @@ cv:
         end_date: 2018
 
     Experience:
+      - company: Meta Reality Labs — End-to-End (E2E) Silicon
+        position: Physical Science Research Intern
+        location: Redmond, WA
+        start_date: Sep 2026
+        end_date: Dec 2026
+        highlights:
+          - "Independently built a real-time **end-to-end AI audio system for AR glasses** across a three-tier split-compute setup (glasses → compute puck → cloud), integrating speech enhancement, ASR (Parakeet), diarization (Nemotron 3), and LLM summarization (Gemma 4 4B); 19.1% WER for a single clean talker."
+          - "Trained from scratch a GRU-based **6-microphone sound localization model** tracking up to 8 sources at **4.7° RMS error on real recordings**; its neural time-frequency masks drive MVDR beamforming on the glasses."
+          - "Developed a **spherical-harmonic memory** rotated with Wigner-D matrices from on-glasses SLAM head pose for head-rotation robustness, and a **sim-to-real** data pipeline with only ~7% real recordings."
+          - "Used **quantization-aware training** with hardware-aware recipes to reach **27.4 dB output SNR** versus float; lowered four models to on-device integer accelerators and optimized firmware on HAPS/ZeBu FPGA emulation."
+          - "Characterized power and latency of on-body versus cloud-offloaded LLM summarization (~3 W power difference)."
+
       - company: Stebner Lab, Georgia Institute of Technology
         position: Graduate Research Assistant
         location: Atlanta, GA

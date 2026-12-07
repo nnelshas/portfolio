@@ -80,6 +80,39 @@ nav: false
 <div class="card mt-3 p-4">
   <div class="row align-items-start">
     <div class="col-sm-9">
+      <h4 class="mb-0">Physical Science Research Intern</h4>
+      <h5 style="color: var(--global-theme-color);">Meta Reality Labs · End-to-End (E2E) Silicon</h5>
+      <p class="text-muted small mb-2"><i class="fa-solid fa-location-dot"></i> Redmond, WA &nbsp;·&nbsp; Sep 2026 – Dec 2026</p>
+      <ul>
+        <li>Independently built a real-time <strong>end-to-end AI audio system for AR glasses</strong> across a three-tier split-compute setup (glasses → compute puck → cloud): sound localization and speech enhancement on the glasses feed transcription (Parakeet), speaker diarization (Nemotron 3), and LLM summarization (Gemma 4 4B) on the puck — reaching <strong>19.1% word error rate</strong> for a single clean talker.</li>
+        <li>Trained from scratch a <strong>6-microphone sound localization model</strong> (GRU-based) that tracks up to 8 simultaneous speakers in azimuth and elevation at <strong>4.7° RMS error on real recordings</strong>; its neural time-frequency masks drive MVDR beamforming on the glasses.</li>
+        <li>Developed a <strong>spherical-harmonic memory</strong> that rotates the model's internal state with Wigner-D matrices using the glasses' own SLAM head pose, so localization stays stable as the wearer turns their head.</li>
+        <li>Built a <strong>sim-to-real</strong> training pipeline from simulated and measured room acoustics, where about 20 minutes of my own recordings (~7% of the data mix) carried the model to real devices.</li>
+        <li>Used <strong>quantization-aware training</strong> and hardware-aware recipes I developed to reach <strong>27.4 dB output SNR</strong> versus the float model, lowered four models onto on-device integer accelerators, and prototyped and optimized firmware on HAPS/ZeBu FPGA emulation.</li>
+        <li>Characterized power and latency of on-body versus cloud-offloaded summarization (~3 W power difference) to set budgets for future on-device features.</li>
+      </ul>
+      <div class="mt-2">
+        {% for tag in "On-Device AI,Quantization-Aware Training,Sound Localization,MVDR Beamforming,Sim-to-Real,Firmware,FPGA Emulation,PyTorch" | split: "," %}
+          <span class="badge mr-1 mb-1" style="background-color: var(--global-theme-color); color: #fff;">{{ tag }}</span>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="col-sm-3 text-center">
+      <div class="card p-3" style="background: var(--global-card-bg-color);">
+        <i class="fa-solid fa-glasses fa-2x" style="color: var(--global-theme-color);"></i>
+        <p class="mt-2 small mb-0"><strong>Meta</strong><br>Reality Labs</p>
+        <hr class="my-2">
+        <p class="small mb-0"><strong>4.7° RMS</strong><br>localization error</p>
+        <hr class="my-2">
+        <p class="small mb-0"><strong>27.4 dB</strong><br>quantized SNR</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card mt-3 p-4">
+  <div class="row align-items-start">
+    <div class="col-sm-9">
       <h4 class="mb-0">Co-Founder & CTO</h4>
       <h5 style="color: var(--global-theme-color);">VitalEyes</h5>
       <p class="text-muted small mb-2"><i class="fa-solid fa-location-dot"></i> Atlanta, GA &nbsp;·&nbsp; May 2020 – April 2021</p>
