@@ -20,7 +20,7 @@ nav: false
       <p class="mb-2"><strong>Thesis:</strong> <em>Multi-material Mass Flow Monitoring and Control for Powder-Blown Directed Energy Deposition</em> &nbsp;·&nbsp; Advisor: Dr. Aaron Stebner</p>
       <ul>
         <li>Built a <strong>self-tuning adaptive controller</strong> (Lyapunov-based MRAC) for a nonlinear powder-transport system with 10–60s delays, deriving the math from first principles for guaranteed stability; a preliminary FPGA implementation <strong>cut flow fluctuations by 70%</strong>.</li>
-        <li>Designed an <strong>Extended Kalman Filter (EKF)</strong> that fuses several sensors into one real-time state estimate on a high-speed testbed — sub-millisecond updates, resilient when a sensor drops out.</li>
+        <li>Designed a <strong>gain-scheduled Kalman filter</strong> that fuses signals from custom-built sensors into a real-time estimate of powder mass flow rate in directed energy deposition (DED).</li>
         <li>Designed a <strong>3-sensor array</strong> (piezoelectric, triboelectric, optical) that measures powder flow rate inside a metal 3D printer in real time, validated against a precision scale — <strong>6 patents pending</strong>.</li>
         <li>Managed the Rapid Prototyping and Electronics Lab (2023–2026); <strong>trained 55+ undergraduates</strong> and mentored 4 graduate researchers.</li>
       </ul>
@@ -165,7 +165,7 @@ nav: false
   <div class="row">
     <div class="col-sm-6">
       <h6><i class="fa-solid fa-wave-square" style="color: var(--global-theme-color);"></i> Control & Estimation</h6>
-      <p class="small">MRAC, Lyapunov Stability Analysis, System Identification, Kalman Filtering (EKF/UKF), Sensor Fusion, Bayesian Inference, Uncertainty Quantification</p>
+      <p class="small">MRAC, Lyapunov Stability Analysis, System Identification, Kalman Filtering (gain-scheduled, EKF), Sensor Fusion, Bayesian Inference, Uncertainty Quantification</p>
 
       <h6 class="mt-3"><i class="fa-solid fa-brain" style="color: var(--global-theme-color);"></i> Machine Learning & Robotics</h6>
       <p class="small">PyTorch, Vision-Language Action Models (OpenVLA), LoRA/PEFT, PLSR, Sim-to-Real Transfer, ROS2</p>
