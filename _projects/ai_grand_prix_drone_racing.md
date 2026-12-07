@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Autonomous FPV Drone Racing
-description: "<strong>SO(3) geometric control</strong>, one-shot gate detection, and an <strong>Extended Kalman Filter (EKF)</strong> for on-the-fly gate localization — a full autonomy stack for high-speed FPV drone racing."
+description: "<strong>AI Grand Prix finalist.</strong> <strong>SO(3) geometric control</strong>, one-shot gate detection, and an <strong>Extended Kalman Filter (EKF)</strong> for on-the-fly gate localization — a full autonomy stack for high-speed FPV drone racing."
 img: assets/img/proj_drone_racing.jpg
 hover_video: assets/video/drone_racing_preview.mp4
 importance: 1
@@ -20,6 +20,8 @@ category: research
 ---
 
 ## Overview
+
+**Our team is a finalist in the AI Grand Prix autonomous drone racing competition.**
 
 A complete perception-and-control stack for **high-speed FPV drone racing** in the AI Grand Prix simulator. With no map of the course, the drone must **detect** each gate, **estimate its position**, and **fly an aggressive trajectory** through it — all in real time.
 
