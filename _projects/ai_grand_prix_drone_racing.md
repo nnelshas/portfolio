@@ -21,7 +21,7 @@ category: research
 
 ## Overview
 
-**Our team is a finalist in the AI Grand Prix autonomous drone racing competition.**
+**Our team is a finalist in the AI Grand Prix autonomous drone racing competition, placing in the top 4 of 15 semifinal teams.**
 
 A complete perception-and-control stack for **high-speed FPV drone racing** in the AI Grand Prix simulator. With no map of the course, the drone must **detect** each gate, **estimate its position**, and **fly an aggressive trajectory** through it — all in real time.
 
