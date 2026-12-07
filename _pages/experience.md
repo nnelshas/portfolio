@@ -16,17 +16,16 @@ nav: false
     <div class="col-sm-9">
       <h4 class="mb-0">Graduate Research Assistant — PhD Thesis</h4>
       <h5 style="color: var(--global-theme-color);">Stebner Lab · Georgia Institute of Technology</h5>
-      <p class="text-muted small mb-2"><i class="fa-solid fa-location-dot"></i> Atlanta, GA &nbsp;·&nbsp; Jan 2022 – Present</p>
+      <p class="text-muted small mb-2"><i class="fa-solid fa-location-dot"></i> Atlanta, GA &nbsp;·&nbsp; Aug 2023 – Present</p>
       <p class="mb-2"><strong>Thesis:</strong> <em>Multi-material Mass Flow Monitoring and Control for Powder-Blown Directed Energy Deposition</em> &nbsp;·&nbsp; Advisor: Dr. Aaron Stebner</p>
       <ul>
         <li>Built a <strong>self-tuning adaptive controller</strong> (Lyapunov-based MRAC) for a nonlinear powder-transport system with 10–60s delays, deriving the math from first principles for guaranteed stability; a preliminary FPGA implementation <strong>cut flow fluctuations by 70%</strong>.</li>
         <li>Designed an <strong>Extended Kalman Filter (EKF)</strong> that fuses several sensors into one real-time state estimate on a high-speed testbed — sub-millisecond updates, resilient when a sensor drops out.</li>
         <li>Designed a <strong>3-sensor array</strong> (piezoelectric, triboelectric, optical) that measures powder flow rate inside a metal 3D printer in real time, validated against a precision scale — <strong>6 patents pending</strong>.</li>
-        <li>Trained a <strong>deep reinforcement learning (PPO) controller</strong> for the same high-delay system: <strong>3× lower tracking error</strong> than classical baselines, transferring from simulation to hardware with no retuning.</li>
         <li>Managed the Rapid Prototyping and Electronics Lab (2023–2026); <strong>trained 55+ undergraduates</strong> and mentored 4 graduate researchers.</li>
       </ul>
       <div class="mt-2 flex-wrap">
-        {% for tag in "MRAC,Lyapunov Adaptation,Kalman Filtering,Deep RL,Sensor Fusion,FPGA,LabVIEW,Python,C++,ROS2" | split: "," %}
+        {% for tag in "MRAC,Lyapunov Adaptation,Kalman Filtering,Sensor Fusion,FPGA,LabVIEW,Python,C++,ROS2" | split: "," %}
           <span class="badge mr-1 mb-1" style="background-color: var(--global-theme-color); color: #fff;">{{ tag }}</span>
         {% endfor %}
       </div>
@@ -169,7 +168,7 @@ nav: false
       <p class="small">MRAC, Lyapunov Stability Analysis, System Identification, Kalman Filtering (EKF/UKF), Sensor Fusion, Bayesian Inference, Uncertainty Quantification</p>
 
       <h6 class="mt-3"><i class="fa-solid fa-brain" style="color: var(--global-theme-color);"></i> Machine Learning & Robotics</h6>
-      <p class="small">PyTorch, Deep RL (PPO/SAC), Vision-Language Action Models (OpenVLA), LoRA/PEFT, PLSR, Sim-to-Real Transfer, ROS2</p>
+      <p class="small">PyTorch, Vision-Language Action Models (OpenVLA), LoRA/PEFT, PLSR, Sim-to-Real Transfer, ROS2</p>
     </div>
     <div class="col-sm-6">
       <h6><i class="fa-solid fa-code" style="color: var(--global-theme-color);"></i> Programming</h6>

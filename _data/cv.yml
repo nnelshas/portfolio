@@ -63,14 +63,13 @@ cv:
       - company: Stebner Lab, Georgia Institute of Technology
         position: Graduate Research Assistant
         location: Atlanta, GA
-        start_date: 2022
+        start_date: 2023
         end_date: Present
         highlights:
           - "**PhD Thesis**: *Multi-material Mass Flow Monitoring and Control for Powder-Blown Directed Energy Deposition* — developing real-time sensing and control systems for advanced metal additive manufacturing."
           - "Designed and deployed an **Extended Kalman Filter (EKF)** for real-time multi-physics sensor fusion and state estimation on a high-speed physical testbed — sub-millisecond cycle times, robust to sensor dropout."
           - "Developed **MRAC with Lyapunov-stable parameter adaptation** for feedforward control of a nonlinear powder transport system with 10–60s delays; derived adaptation laws from Lyapunov stability theory; achieved **70% fluctuation mitigation** in preliminary implementation."
           - "Designed a **3-sensor array** (piezoelectric, triboelectric, optical) for real-time in-line powder mass flow monitoring — validated against precision mass scale, **5 patents pending**."
-          - "Deployed a **Deep RL (PPO) agent** to achieve robust feed-forward control of a nonlinear high-delay system; achieved 3× reduction in tracking error vs. classical baselines with zero-shot sim-to-real transfer."
           - "Managed the Rapid Prototyping and Electronics Lab (2023–2026); **trained 55 undergraduates** in manufacturing, mentored 4 graduate researchers."
 
       - company: Los Alamos National Laboratory (LANL)
@@ -160,7 +159,7 @@ cv:
         keywords: "MRAC, Lyapunov Stability Analysis, System Identification, Kalman Filtering (EKF/UKF), Sensor Fusion, Bayesian Inference, Uncertainty Quantification"
 
       - name: Machine Learning & Robotics
-        keywords: "PyTorch, Deep RL (PPO/SAC), Vision-Language Action Models (OpenVLA/VLA), LoRA/PEFT, Sim-to-Real Transfer, PLSR, ROS2"
+        keywords: "PyTorch, Vision-Language Action Models (OpenVLA/VLA), LoRA/PEFT, Sim-to-Real Transfer, PLSR, ROS2"
 
       - name: Programming
         keywords: "Python, C++, MATLAB/Simulink, SLURM (HPC), LabVIEW (FPGA), Git"

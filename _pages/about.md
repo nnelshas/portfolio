@@ -49,7 +49,7 @@ I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating 
   <div class="col-sm-4">
     <div class="card p-3 h-100" style="border-top: 3px solid var(--global-theme-color);">
       <h6><strong><i class="fa-solid fa-brain"></i> Learning-Based Systems</strong></h6>
-      <p class="small mb-0">Uncertainty estimates for robot foundation models (99.2% on the LIBERO benchmark), deep reinforcement learning for control, and <strong>teaching cheap sensors to imitate expensive ones</strong> via cross-modal knowledge transfer.</p>
+      <p class="small mb-0">Uncertainty estimates for robot foundation models (99.2% on the LIBERO benchmark) and <strong>teaching cheap sensors to imitate expensive ones</strong> via cross-modal knowledge transfer.</p>
     </div>
   </div>
 </div>
@@ -102,7 +102,6 @@ I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating 
     "Sensor Fusion",
     "State Estimation",
     "Adaptive Control",
-    "Reinforcement Learning",
     "Autonomous Systems",
     "Perception"
   ],
