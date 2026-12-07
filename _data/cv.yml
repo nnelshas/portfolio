@@ -71,7 +71,7 @@ cv:
           - "Developed **MRAC with Lyapunov-stable parameter adaptation** for feedforward control of a nonlinear powder transport system with 10–60s delays; derived adaptation laws from Lyapunov stability theory; achieved **70% fluctuation mitigation** in preliminary implementation."
           - "Designed a **3-sensor array** (piezoelectric, triboelectric, optical) for real-time in-line powder mass flow monitoring — validated against precision mass scale, **5 patents pending**."
           - "Deployed a **Deep RL (PPO) agent** to achieve robust feed-forward control of a nonlinear high-delay system; achieved 3× reduction in tracking error vs. classical baselines with zero-shot sim-to-real transfer."
-          - "Manage the Rapid Prototyping and Electronics Lab; **trained 55 undergraduates** in manufacturing, mentored 4 graduate researchers."
+          - "Managed the Rapid Prototyping and Electronics Lab (2023–2026); **trained 55 undergraduates** in manufacturing, mentored 4 graduate researchers."
 
       - company: Los Alamos National Laboratory (LANL)
         position: Graduate Research Scientist
@@ -95,19 +95,22 @@ cv:
 
     Volunteer:
       - company: Community STEM Outreach & Education
-        position: Volunteer Educator
+        position: Volunteer
         location: Atlanta, GA
         start_date: 2024
-        end_date: Present
+        end_date: 2026
         highlights:
-          - "Developing STEM enrichment curriculum for the **Atlanta Mission Women's Shelter** (unhoused children)."
-          - "Building math skills with underserved K-12 students via **Agape Community Outreach**."
+          - "Served meals and ran activities for children at the **Atlanta Mission Women's Shelter**."
+          - "Tutored underserved K-12 students in math and language via **Agape Community Outreach**."
 
     Awards:
       - title: NSF-GRFP (Graduate Research Fellowship)
         date: 2024
         awarder: National Science Foundation
         summary: "Highly competitive national fellowship (~2,000 awarded/year). Provides 3 years of stipend and tuition support."
+
+      - title: Office of Technology Licensing Leadership Award
+        date: 2026
 
       - title: Finalist, ME Outstanding Scholar Award
         date: 2022

@@ -23,7 +23,7 @@ nav: false
         <li>Designed an <strong>Extended Kalman Filter (EKF)</strong> that fuses several sensors into one real-time state estimate on a high-speed testbed — sub-millisecond updates, resilient when a sensor drops out.</li>
         <li>Designed a <strong>3-sensor array</strong> (piezoelectric, triboelectric, optical) that measures powder flow rate inside a metal 3D printer in real time, validated against a precision scale — <strong>6 patents pending</strong>.</li>
         <li>Trained a <strong>deep reinforcement learning (PPO) controller</strong> for the same high-delay system: <strong>3× lower tracking error</strong> than classical baselines, transferring from simulation to hardware with no retuning.</li>
-        <li>Manage the Rapid Prototyping and Electronics Lab; <strong>trained 55+ undergraduates</strong> and mentored 4 graduate researchers.</li>
+        <li>Managed the Rapid Prototyping and Electronics Lab (2023–2026); <strong>trained 55+ undergraduates</strong> and mentored 4 graduate researchers.</li>
       </ul>
       <div class="mt-2 flex-wrap">
         {% for tag in "MRAC,Lyapunov Adaptation,Kalman Filtering,Deep RL,Sensor Fusion,FPGA,LabVIEW,Python,C++,ROS2" | split: "," %}
@@ -146,11 +146,11 @@ nav: false
   <div class="row">
     <div class="col-sm-4">
       <h5><i class="fa-solid fa-chalkboard-user" style="color: var(--global-theme-color);"></i> Lab Management</h5>
-      <p class="small">Manage Georgia Tech's Rapid Prototyping and Electronics Lab. Trained <strong>55+ undergraduates</strong> in embedded systems, electronics, and prototyping, and mentored 4 graduate researchers on research methods and execution.</p>
+      <p class="small">Managed Georgia Tech's Rapid Prototyping and Electronics Lab (2023–2026). Trained <strong>55+ undergraduates</strong> in embedded systems, electronics, and prototyping, and mentored 4 graduate researchers on research methods and execution.</p>
     </div>
     <div class="col-sm-4">
       <h5><i class="fa-solid fa-people-group" style="color: var(--global-theme-color);"></i> STEM Outreach</h5>
-      <p class="small">Volunteer with Atlanta-area programs: STEM curriculum for the <strong>Atlanta Mission Women's Shelter</strong> (unhoused children) and building math skills with underserved K-12 students via <strong>Agape Community Outreach</strong>.</p>
+      <p class="small">Volunteered with Atlanta-area programs (2024–2026): served meals and ran activities for children at the <strong>Atlanta Mission Women's Shelter</strong>, and tutored underserved K-12 students in math and language via <strong>Agape Community Outreach</strong>.</p>
     </div>
     <div class="col-sm-4">
       <h5><i class="fa-solid fa-graduation-cap" style="color: var(--global-theme-color);"></i> Thesis Committee</h5>
