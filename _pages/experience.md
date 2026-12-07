@@ -81,7 +81,7 @@ nav: false
   <div class="row align-items-start">
     <div class="col-sm-9">
       <h4 class="mb-0">Physical Science Research Intern</h4>
-      <h5 style="color: var(--global-theme-color);">Meta Reality Labs · End-to-End (E2E) Silicon</h5>
+      <h5 style="color: var(--global-theme-color);">Meta Reality Labs</h5>
       <p class="text-muted small mb-2"><i class="fa-solid fa-location-dot"></i> Redmond, WA &nbsp;·&nbsp; Sep 2026 – Dec 2026</p>
       <ul>
         <li>Independently built a real-time <strong>end-to-end AI audio system for AR glasses</strong> across a three-tier split-compute setup (glasses → compute puck → cloud): sound localization and speech enhancement on the glasses feed transcription (Parakeet), speaker diarization (Nemotron 3), and LLM summarization (Gemma 4 4B) on the puck — reaching <strong>19.1% word error rate</strong> for a single clean talker.</li>
