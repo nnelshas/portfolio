@@ -23,6 +23,8 @@ category: research
 
 **Our team finished in the top 5 of the AI Grand Prix autonomous drone racing competition, after reaching the finals as one of the top 4 of 15 semifinal teams.**
 
+The full stack is open source: **[AIofSauron/sulimo on GitHub](https://github.com/AIofSauron/sulimo)**.
+
 A complete perception-and-control stack for **high-speed FPV drone racing** in the AI Grand Prix simulator. With no map of the course, the drone must **detect** each gate, **estimate its position**, and **fly an aggressive trajectory** through it — all in real time.
 
 The stack has three tightly coupled pieces:
