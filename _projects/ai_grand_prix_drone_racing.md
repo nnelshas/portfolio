@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Sulimo: Autonomous FPV Drone Racing"
-description: "<strong>AI Grand Prix top-5 finish.</strong> <strong>Sulimo</strong> is an open-source autonomy stack that races a real quadcopter with only a <strong>monocular camera and IMU</strong>: learned gate perception, an <strong>error-state Kalman filter</strong>, and <strong>SE(3) geometric control</strong>."
+title: "AI Grand Prix: Autonomous FPV Drone Racing"
+description: "<strong>Top-5 AI Grand Prix finish.</strong> <strong>Sulimo</strong> is an open-source autonomy stack that races a real quadcopter with only a <strong>monocular camera and IMU</strong>: learned gate perception, an <strong>error-state Kalman filter</strong>, and <strong>SE(3) geometric control</strong>."
 img: assets/img/proj_sulimo_race.jpg
 hover_video: assets/video/sulimo_race_preview.mp4
 importance: 1
