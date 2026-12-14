@@ -48,8 +48,8 @@ I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating 
   </div>
   <div class="col-sm-4">
     <div class="card p-3 h-100" style="border-top: 3px solid var(--global-theme-color);">
-      <h6><strong><i class="fa-solid fa-brain"></i> Learning-Based Systems</strong></h6>
-      <p class="small mb-0">Uncertainty estimates for robot foundation models (99.2% on the LIBERO benchmark) and <strong>teaching cheap sensors to imitate expensive ones</strong> via cross-modal knowledge transfer.</p>
+      <h6><strong><i class="fa-solid fa-flag-checkered"></i> Autonomous Drone Racing</strong></h6>
+      <p class="small mb-0"><strong>Top-5 finish at the 2026 AI Grand Prix</strong> with <a href="{{ '/projects/ai_grand_prix_drone_racing/' | relative_url }}">Sulimo</a>, our open-source stack that races a real quadcopter at 11.9 s a lap using only a camera and an IMU.</p>
     </div>
   </div>
 </div>
