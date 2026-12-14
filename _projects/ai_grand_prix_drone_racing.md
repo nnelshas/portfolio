@@ -13,7 +13,7 @@ category: research
     <video width="100%" controls autoplay muted loop playsinline poster="{{ 'assets/img/proj_drone_racing.jpg' | relative_url }}" style="border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
       <source src="{{ '/assets/video/drone_racing.mp4' | relative_url }}" type="video/mp4">
     </video>
-    <p style="color: var(--global-theme-color); font-weight: bold; margin-top: 6px;">FPV onboard view — the autonomy stack flying a simulated AI Grand Prix course in ACRO mode.</p>
+    <p style="color: var(--global-theme-color); font-weight: bold; margin-top: 6px;">Simulation vs. real flight — the autonomy stack flying a two-lap AI Grand Prix race course on the real drone, side by side with the same run in simulation.</p>
   </div>
 </div>
 
@@ -25,7 +25,7 @@ category: research
 
 The full stack is open source: **[AIofSauron/sulimo on GitHub](https://github.com/AIofSauron/sulimo)**.
 
-A complete perception-and-control stack for **high-speed FPV drone racing** in the AI Grand Prix simulator. With no map of the course, the drone must **detect** each gate, **estimate its position**, and **fly an aggressive trajectory** through it — all in real time.
+A complete perception-and-control stack for **high-speed FPV drone racing**, developed in simulation and flown on a **real racing quadcopter** at the AI Grand Prix. With no map of the course, the drone must **detect** each gate, **estimate its position**, and **fly an aggressive trajectory** through it — all in real time.
 
 The stack has three tightly coupled pieces:
 
@@ -87,4 +87,4 @@ The stack has three tightly coupled pieces:
 
 `Python` · `SO(3) Geometric Control` · `Computer Vision` · `One-Shot Detection` · `Extended Kalman Filter (EKF)` · `State Estimation` · `Quadrotor Dynamics` · `FPV Simulation`
 
-_Autonomous drone racing — AI Grand Prix simulator_
+_Autonomous drone racing — 2026 AI Grand Prix_
