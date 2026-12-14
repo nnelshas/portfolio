@@ -23,9 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/portfolio/resume/";
           },
-        },{id: "projects-autonomous-fpv-drone-racing",
-          title: 'Autonomous FPV Drone Racing',
-          description: "AI Grand Prix top-5 finish. An open-source autonomy stack that races a real quadcopter with only a monocular camera and IMU: learned gate perception, an error-state Kalman filter, and SE(3) geometric control.",
+        },{id: "projects-sulimo-autonomous-fpv-drone-racing",
+          title: 'Sulimo: Autonomous FPV Drone Racing',
+          description: "AI Grand Prix top-5 finish. Sulimo is an open-source autonomy stack that races a real quadcopter with only a monocular camera and IMU: learned gate perception, an error-state Kalman filter, and SE(3) geometric control.",
           section: "Projects",handler: () => {
               window.location.href = "/portfolio/projects/ai_grand_prix_drone_racing/";
             },},{id: "projects-community-stem-outreach",
