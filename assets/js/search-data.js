@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "projects-autonomous-fpv-drone-racing",
           title: 'Autonomous FPV Drone Racing',
-          description: "SO(3) geometric control, one-shot gate detection, and an Extended Kalman Filter (EKF) for on-the-fly gate localization — a full autonomy stack for high-speed FPV drone racing.",
+          description: "AI Grand Prix top-5 finish. An open-source autonomy stack that races a real quadcopter with only a monocular camera and IMU: learned gate perception, an error-state Kalman filter, and SE(3) geometric control.",
           section: "Projects",handler: () => {
               window.location.href = "/portfolio/projects/ai_grand_prix_drone_racing/";
             },},{id: "projects-community-stem-outreach",
