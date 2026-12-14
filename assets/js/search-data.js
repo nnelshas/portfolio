@@ -30,7 +30,7 @@ ninja.data = [{
               window.location.href = "/portfolio/projects/ai_grand_prix_drone_racing/";
             },},{id: "projects-community-stem-outreach",
           title: 'Community STEM Outreach',
-          description: "STEM enrichment for underserved K-12 students in Atlanta.",
+          description: "Volunteer tutoring for underserved K-12 students in Atlanta.",
           section: "Projects",handler: () => {
               window.location.href = "/portfolio/projects/community_stem_outreach/";
             },},{id: "projects-deformable-kernels-for-curved-surface-nde",
