@@ -21,7 +21,7 @@ category: research
 
 ## Overview
 
-**Our team, AI of Sauron, finished in the top 5 of the 2026 AI Grand Prix autonomous drone racing competition, after reaching the finals as one of the top 4 of 15 semifinal teams.**
+**Team AI of Sauron finished in the top 5 of the 2026 AI Grand Prix autonomous drone racing competition, after reaching the finals as one of the top 4 of 15 semifinal teams.**
 
 We designed and built the full autonomy stack ourselves, then open-sourced it as **[Sulimo (AIofSauron/sulimo on GitHub)](https://github.com/AIofSauron/sulimo)**.
 
