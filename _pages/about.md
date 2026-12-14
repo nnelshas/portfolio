@@ -27,7 +27,7 @@ latest_posts:
   enabled: false
 ---
 
-I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating May 2028). I build **real-time sensing and control systems on real hardware for noisy, non-linear systems**, combining control theory, physical sensors, and machine learning. My thesis unites all three to monitor and control metal 3D printing as it happens; in parallel, I work with **Los Alamos National Laboratory** on perception for robots that inspect structures for hidden damage. Most recently, as a **Physical Science Research Intern at Meta Reality Labs**, I built a real-time, end-to-end on-device AI audio system for AR glasses, from model training to firmware. Our team also finished in the **top 5 at the 2026 AI Grand Prix** autonomous drone racing finals, and we open-sourced the full racing stack as [**Sulimo**](https://github.com/AIofSauron/sulimo). I’m drawn to safety-critical autonomy: self-driving vehicles, inspection robotics, and manufacturing automation.
+I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating May 2028). I build **real-time sensing and control systems on real hardware for noisy, non-linear systems**, combining control theory, physical sensors, and machine learning. My thesis unites all three to monitor and control metal 3D printing as it happens; in parallel, I work with **Los Alamos National Laboratory** on perception for robots that inspect structures for hidden damage. Most recently, as a **Physical Science Research Intern at Meta Reality Labs**, I built a real-time, end-to-end on-device AI audio system for AR glasses, from model training to firmware. Our team also finished in the **top 5 at the 2026 AI Grand Prix** autonomous drone racing finals, and we open-sourced the racing stack we built for it as [**Sulimo**](https://github.com/AIofSauron/sulimo). I’m drawn to safety-critical autonomy: self-driving vehicles, inspection robotics, and manufacturing automation.
 
 ---
 
@@ -49,7 +49,7 @@ I’m a **Robotics PhD candidate at Georgia Tech** (NSF-GRFP Fellow, graduating 
   <div class="col-sm-4">
     <div class="card p-3 h-100" style="border-top: 3px solid var(--global-theme-color);">
       <h6><strong><i class="fa-solid fa-flag-checkered"></i> Top-5 AI Grand Prix Finish</strong></h6>
-      <p class="small mb-0">Our team placed in the <strong>top 5 at the 2026 autonomous drone racing finals</strong> with <a href="{{ '/projects/ai_grand_prix_drone_racing/' | relative_url }}">Sulimo</a>, our open-source stack that races a real quadcopter at 11.9 s a lap using only a camera and an IMU.</p>
+      <p class="small mb-0">Our team placed in the <strong>top 5 at the 2026 autonomous drone racing finals</strong> with <a href="{{ '/projects/ai_grand_prix_drone_racing/' | relative_url }}">Sulimo</a>, the autonomy stack we built from scratch and then open-sourced. It races a real quadcopter at 11.9 s a lap using only a camera and an IMU.</p>
     </div>
   </div>
 </div>

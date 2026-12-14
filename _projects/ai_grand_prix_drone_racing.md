@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "AI Grand Prix: Autonomous FPV Drone Racing"
-description: "<strong>Top-5 AI Grand Prix finish.</strong> <strong>Sulimo</strong> is an open-source autonomy stack that races a real quadcopter with only a <strong>monocular camera and IMU</strong>: learned gate perception, an <strong>error-state Kalman filter</strong>, and <strong>SE(3) geometric control</strong>."
+description: "<strong>Top-5 AI Grand Prix finish.</strong> We built and open-sourced <strong>Sulimo</strong>, an autonomy stack that races a real quadcopter with only a <strong>monocular camera and IMU</strong>: learned gate perception, an <strong>error-state Kalman filter</strong>, and <strong>SE(3) geometric control</strong>."
 img: assets/img/proj_sulimo_race.jpg
 hover_video: assets/video/sulimo_race_preview.mp4
 importance: 1
@@ -23,9 +23,9 @@ category: research
 
 **Our team, AI of Sauron, finished in the top 5 of the 2026 AI Grand Prix autonomous drone racing competition, after reaching the finals as one of the top 4 of 15 semifinal teams.**
 
-The full stack is open source: **[AIofSauron/sulimo on GitHub](https://github.com/AIofSauron/sulimo)**.
+We designed and built the full autonomy stack ourselves, then open-sourced it as **[Sulimo (AIofSauron/sulimo on GitHub)](https://github.com/AIofSauron/sulimo)**.
 
-**Sulimo** flies a racing quadcopter autonomously from takeoff, through a multi-gate course, and back to landing using only a **monocular camera, an onboard IMU, and a gate map**, with no external motion capture. At the Finals it recorded an official two-lap race of **23.92 s (11.90 s per lap)**, with all perception, estimation, and control running onboard a Jetson Orin NX.
+**Sulimo**, the stack we developed, flies a racing quadcopter autonomously from takeoff, through a multi-gate course, and back to landing using only a **monocular camera, an onboard IMU, and a gate map**, with no external motion capture. At the Finals it recorded an official two-lap race of **23.92 s (11.90 s per lap)**, with all perception, estimation, and control running onboard a Jetson Orin NX.
 
 <div class="row mt-3 mb-3">
   <div class="col-sm-4 text-center">
