@@ -2,16 +2,16 @@
 layout: page
 title: "Sulimo: Autonomous FPV Drone Racing"
 description: "<strong>AI Grand Prix top-5 finish.</strong> <strong>Sulimo</strong> is an open-source autonomy stack that races a real quadcopter with only a <strong>monocular camera and IMU</strong>: learned gate perception, an <strong>error-state Kalman filter</strong>, and <strong>SE(3) geometric control</strong>."
-img: assets/img/proj_drone_racing.jpg
-hover_video: assets/video/drone_racing_preview.mp4
+img: assets/img/proj_sulimo_race.jpg
+hover_video: assets/video/sulimo_race_preview.mp4
 importance: 1
 category: research
 ---
 
 <div class="row mb-4">
   <div class="col-sm-12">
-    <video width="100%" controls autoplay muted loop playsinline poster="{{ 'assets/img/proj_drone_racing.jpg' | relative_url }}" style="border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
-      <source src="{{ '/assets/video/drone_racing.mp4' | relative_url }}" type="video/mp4">
+    <video width="100%" controls autoplay muted loop playsinline poster="{{ 'assets/img/proj_sulimo_race.jpg' | relative_url }}" style="border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+      <source src="{{ '/assets/video/sulimo_race.mp4' | relative_url }}" type="video/mp4">
     </video>
     <p style="color: var(--global-theme-color); font-weight: bold; margin-top: 6px;">Simulation vs. real flight — the autonomy stack flying a two-lap AI Grand Prix race course on the real drone, side by side with the same run in simulation.</p>
   </div>
