@@ -111,6 +111,10 @@ cv:
       - title: Office of Technology Licensing Leadership Award
         date: 2026
 
+      - title: "AI Grand Prix Autonomous Drone Racing: Top-5 Finish"
+        date: 2026
+        summary: "Finals team (top 4 of 15 semifinal teams); open-sourced the racing stack at github.com/AIofSauron/sulimo."
+
       - title: Finalist, ME Outstanding Scholar Award
         date: 2022
         awarder: Georgia Tech School of Mechanical Engineering
