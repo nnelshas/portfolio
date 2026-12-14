@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Autonomous FPV Drone Racing
-description: "<strong>AI Grand Prix top-5 finish.</strong> <strong>SO(3) geometric control</strong>, one-shot gate detection, and an <strong>Extended Kalman Filter (EKF)</strong> for on-the-fly gate localization — a full autonomy stack for high-speed FPV drone racing."
+description: "<strong>AI Grand Prix top-5 finish.</strong> An open-source autonomy stack that races a real quadcopter with only a <strong>monocular camera and IMU</strong>: learned gate perception, an <strong>error-state Kalman filter</strong>, and <strong>SE(3) geometric control</strong>."
 img: assets/img/proj_drone_racing.jpg
 hover_video: assets/video/drone_racing_preview.mp4
 importance: 1
@@ -21,70 +21,75 @@ category: research
 
 ## Overview
 
-**Our team finished in the top 5 of the AI Grand Prix autonomous drone racing competition, after reaching the finals as one of the top 4 of 15 semifinal teams.**
+**Our team, AI of Sauron, finished in the top 5 of the 2026 AI Grand Prix autonomous drone racing competition, after reaching the finals as one of the top 4 of 15 semifinal teams.**
 
 The full stack is open source: **[AIofSauron/sulimo on GitHub](https://github.com/AIofSauron/sulimo)**.
 
-A complete perception-and-control stack for **high-speed FPV drone racing**, developed in simulation and flown on a **real racing quadcopter** at the AI Grand Prix. With no map of the course, the drone must **detect** each gate, **estimate its position**, and **fly an aggressive trajectory** through it — all in real time.
-
-The stack has three tightly coupled pieces:
+**Sulimo** flies a racing quadcopter autonomously from takeoff, through a multi-gate course, and back to landing using only a **monocular camera, an onboard IMU, and a gate map**, with no external motion capture. At the Finals it recorded an official two-lap race of **23.92 s (11.90 s per lap)**, with all perception, estimation, and control running onboard a Jetson Orin NX.
 
 <div class="row mt-3 mb-3">
   <div class="col-sm-4 text-center">
     <div class="card p-3" style="border-left: 4px solid var(--global-theme-color);">
-      <h2 style="color: var(--global-theme-color); font-size: 2.5rem; margin: 0;">SO(3)</h2>
-      <p class="mb-0"><strong>Geometric controller on the rotation manifold</strong></p>
+      <h2 style="color: var(--global-theme-color); font-size: 2.5rem; margin: 0;">Top 5</h2>
+      <p class="mb-0"><strong>2026 AI Grand Prix Finals</strong></p>
     </div>
   </div>
   <div class="col-sm-4 text-center">
     <div class="card p-3" style="border-left: 4px solid var(--global-theme-color);">
-      <h2 style="color: var(--global-theme-color); font-size: 2.5rem; margin: 0;">1-shot</h2>
-      <p class="mb-0"><strong>Single-pass gate detection per frame</strong></p>
+      <h2 style="color: var(--global-theme-color); font-size: 2.5rem; margin: 0;">11.90 s</h2>
+      <p class="mb-0"><strong>Per lap in the official two-lap race</strong></p>
     </div>
   </div>
   <div class="col-sm-4 text-center">
     <div class="card p-3" style="border-left: 4px solid var(--global-theme-color);">
-      <h2 style="color: var(--global-theme-color); font-size: 2.5rem; margin: 0;">EKF</h2>
-      <p class="mb-0"><strong>On-the-fly gate position estimation</strong></p>
+      <h2 style="color: var(--global-theme-color); font-size: 2.5rem; margin: 0;">Camera + IMU</h2>
+      <p class="mb-0"><strong>No external motion capture</strong></p>
     </div>
   </div>
 </div>
 
 ---
 
-## SO(3) Geometric Controller
+## Perception
 
-- **Control on the rotation manifold:** Tracks orientation directly on the rotation group **SO(3)**, avoiding the gimbal-lock and wind-up problems of Euler-angle controllers — which matters at the steep bank and pitch angles of racing.
-- **Geometric tracking law:** Measures orientation and angular-velocity error on the manifold itself, producing thrust and torque commands that stay valid through near-aerobatic maneuvers.
-- **High-speed agility:** Tuned for fast, time-optimal paths between gates, not gentle hover-to-hover moves.
-- **Cascaded design:** An outer position/velocity loop sets the desired thrust direction; the inner SO(3) attitude loop rotates the drone to match it.
+- **Learned gate detection:** A TensorRT gate-corner network finds gate corners in the onboard camera image at 30+ fps on the Jetson Orin NX.
+- **Close-range coverage:** A quantization-aware-trained (INT8) gate segment classifier keeps producing measurements when a gate is so close that it runs out of frame.
+- **CPU fallback:** A classical C++ detector runs the same pipeline without a GPU, for simulation and testing.
 
-## One-Shot Gate Detection
+## State Estimation
 
-- **One pass per frame:** A single-shot detector finds gates directly in the onboard camera image — no slow multi-stage pipeline — keeping latency low enough for high-speed flight.
-- **Robust to motion:** Still finds gates through motion blur, skewed perspective, and partial views as the drone banks and rolls through the course.
-- **Feeds the estimator:** Each detection is a measurement of where the next gate sits in the image, which the filter turns into a real-world position.
+- **Error-state Kalman filter:** A 15-state ESKF fuses high-rate IMU data with gate measurements matched against the course map.
+- **Vision-only position fixes:** Gate detections are the drone's only absolute position reference, so the filter carries the estimate through the gaps between gates on the IMU alone.
 
-## EKF Gate Localization
+## Trajectory and Control
 
-- **Locates gates on the fly:** An **Extended Kalman Filter (EKF)** combines successive detections with the drone's own motion to recover each gate's 3-D position — the course is discovered mid-flight, not given in advance.
-- **Handles nonlinear geometry:** The EKF linearizes the nonlinear camera-projection measurement model at each step, fusing 2-D image detections into a metric 3-D gate estimate.
-- **Noise-aware fusion:** Treats each detection as a noisy measurement, smoothing jittery per-frame readings into a stable target the controller can aim for.
-- **Closes the loop:** The filtered gate estimate becomes the target for the trajectory and SO(3) controller, tying perception and control together through one consistent estimate.
+- **Minimum-snap trajectories:** The racing line is generated offline as a minimum-snap trajectory, with heading planned around the camera's tilt so the next gate stays in view.
+- **Geometric control:** An SE(3) tracking controller with a tilt-prioritized SO(3) attitude loop commands body rates directly, avoiding the gimbal-lock problems of Euler-angle controllers at racing bank angles.
+- **Flight sequencing:** A sequencer takes the drone through preflight, takeoff, the course, and landing, with a human pilot always holding arm/disarm and override switches.
+
+## Course Mapping
+
+- **Gate SLAM:** The course map is built by carrying the drone through the course by hand; a SLAM pipeline turns that walk into a verified gate map and trajectory package.
+
+## Simulation to Real Flight
+
+- **Lockstep simulation:** The full flight stack runs closed-loop in Gazebo with the real Betaflight firmware in lockstep, on a first-principles quadcopter model.
+- **Sim-to-real parity:** The same code flies the simulator and the real drone, as the side-by-side video above shows.
+- **Virtual qualifier:** The first version of the stack raced in the AI Grand Prix simulator on an unmapped course, using one-shot gate detection and an extended Kalman filter (EKF) to locate gates on the fly.
 
 ---
 
 ## How It Fits Together
 
-1. **See** — the one-shot detector finds gates in the current FPV frame.
-2. **Estimate** — the EKF fuses detections over time into a metric gate position.
-3. **Plan & Track** — an aggressive trajectory toward the estimated gate is tracked by the SO(3) geometric controller.
-4. **Repeat** — the loop runs continuously at high speed as the drone races gate-to-gate.
+1. **Map** — walk the course once to build the gate map and racing trajectory.
+2. **See** — the onboard network detects gates in each camera frame.
+3. **Estimate** — the ESKF fuses detections with the IMU into a full state estimate.
+4. **Track** — the geometric controller flies the minimum-snap trajectory at racing speed.
 
 ---
 
 ## Tools
 
-`Python` · `SO(3) Geometric Control` · `Computer Vision` · `One-Shot Detection` · `Extended Kalman Filter (EKF)` · `State Estimation` · `Quadrotor Dynamics` · `FPV Simulation`
+`ROS 2 Humble` · `C++17` · `Python` · `TensorRT` · `Jetson Orin NX` · `Betaflight` · `Gazebo` · `Error-State Kalman Filter (ESKF)` · `SE(3) Geometric Control` · `Gate SLAM`
 
 _Autonomous drone racing — 2026 AI Grand Prix_
